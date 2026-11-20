@@ -5,8 +5,11 @@ Package.describe({
   git: 'https://github.com/meteorhacks/picker.git'
 });
 
+// path-to-regexp 1.9.0 matches an optional parameter followed by text, or two parameters, within one
+// path segment differently from 1.2.1. Favro adds no Picker routes: its only user, meteor-emails, has
+// addRoutes turned off in every app.
 Npm.depends({
-  'path-to-regexp': '1.2.1'
+  'path-to-regexp': '1.9.0'
 });
 
 Package.onUse(function(api) {

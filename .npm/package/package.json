@@ -2,6 +2,6 @@
   "name": "meteorhacks-picker",
   "private": true,
   "dependencies": {
-    "path-to-regexp": "1.2.1"
+    "path-to-regexp": "1.9.0"
   }
 }
